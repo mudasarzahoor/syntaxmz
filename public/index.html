@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SyntaxMZ | Mudasar Zahoor - Modern Web Development & Digital Solutions</title>
+  <meta name="description" content="Premium developer portfolio and digital solutions for business websites, dashboards, and custom portfolios by Mudasar Zahoor.">
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/img/logo.svg" id="fav-icon">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Styling -->
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <!-- PRELOADER -->
+  <div id="preloader">
+    <div class="preloader-content">
+      <h1 class="preloader-logo" id="preloader-text">SyntaxMZ</h1>
+      <div class="loading-bar-container">
+        <div class="loading-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="header">
+    <div class="container navbar-container">
+      <a href="#" class="logo" id="nav-logo">SyntaxMZ</a>
+      <nav class="nav-menu">
+        <a href="#" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn-primary nav-cta" id="nav-cta-btn">Hire Me</a>
+      <button class="mobile-nav-toggle" aria-label="Toggle Navigation">
+        <i class="bi bi-list"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section">
+    <div class="container hero-container">
+      <div class="hero-content">
+        <span class="hero-intro" id="hero-intro">Hello, I'm</span>
+        <h1 class="hero-name" id="hero-name">Mudasar Zahoor</h1>
+        <h2 class="hero-role" id="hero-role">Frontend Developer • Web Designer • Digital Creator</h2>
+        <p class="hero-desc" id="hero-desc">
+          I design and build premium responsive websites, corporate portfolios, and custom web applications that combine creative interfaces with high-performance code.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary btn-lg" id="hero-btn">Hire Me</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <canvas id="tech-visual-canvas"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="about-section section-padding">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title" id="about-title">About Me</h2>
+        <div class="title-underline"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-info">
+          <p class="about-text" id="about-content">
+            I am a passionate frontend developer and digital solutions architect with expertise in designing highly interactive, user-friendly, and modern responsive websites. I specialize in turning complex designs into functional, clean, and optimized web layouts. My goal is to build digital products that offer both elegance and professional scalability.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <i class="bi bi-check-circle-fill"></i>
+              <span>Premium UI/UX Design</span>
+            </div>
+            <div class="highlight-item">
+              <i class="bi bi-check-circle-fill"></i>
+              <span>Responsive Web Development</span>
+            </div>
+            <div class="highlight-item">
+              <i class="bi bi-check-circle-fill"></i>
+              <span>SEO & Performance Optimization</span>
+            </div>
+            <div class="highlight-item">
+              <i class="bi bi-check-circle-fill"></i>
+              <span>Custom Dashboard / CMS Admin Panels</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-image-container">
+          <div class="profile-placeholder" id="profile-image-wrapper">
+            <!-- Dynamically replaced by admin-uploaded image if exists -->
+            <i class="bi bi-image"></i>
+            <span class="placeholder-text">Profile Image Will Be Added From Admin Dashboard</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="cta-section section-padding">
+    <div class="container">
+      <div class="cta-card">
+        <div class="cta-content">
+          <h2 class="cta-title" id="cta-title">Have a Project in Mind? Let's Build It Together.</h2>
+          <p class="cta-desc" id="cta-desc">
+            I am always open to discussing new projects, creative ideas, or opportunities to be part of your vision. Drop me an email or a message on WhatsApp and let's start building.
+          </p>
+        </div>
+        <div class="cta-actions">
+          <a href="mailto:admin@syntaxmz.com" class="btn btn-white" id="cta-email"><i class="bi bi-envelope-fill"></i> Email Me</a>
+          <a href="https://wa.me/923000000000" class="btn btn-whatsapp" id="cta-whatsapp" target="_blank"><i class="bi bi-whatsapp"></i> WhatsApp Me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills" class="skills-section section-padding">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">My Skills</h2>
+        <div class="title-underline"></div>
+      </div>
+      <div class="skills-grid" id="skills-container">
+        <!-- Loaded Dynamically -->
+        <div class="skill-card">
+          <div class="skill-info">
+            <span class="skill-name">HTML</span>
+            <span class="skill-percentage">99%</span>
+          </div>
+          <div class="progress-bar-track">
+            <div class="progress-bar-fill" data-percentage="99"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-info">
+            <span class="skill-name">CSS</span>
+            <span class="skill-percentage">98%</span>
+          </div>
+          <div class="progress-bar-track">
+            <div class="progress-bar-fill" data-percentage="98"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-info">
+            <span class="skill-name">JavaScript</span>
+            <span class="skill-percentage">95%</span>
+          </div>
+          <div class="progress-bar-track">
+            <div class="progress-bar-fill" data-percentage="95"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-info">
+            <span class="skill-name">Git</span>
+            <span class="skill-percentage">92%</span>
+          </div>
+          <div class="progress-bar-track">
+            <div class="progress-bar-fill" data-percentage="92"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-info">
+            <span class="skill-name">GitHub</span>
+            <span class="skill-percentage">95%</span>
+          </div>
+          <div class="progress-bar-track">
+            <div class="progress-bar-fill" data-percentage="95"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-info">
+            <span class="skill-name">VS Code</span>
+            <span class="skill-percentage">98%</span>
+          </div>
+          <div class="progress-bar-track">
+            <div class="progress-bar-fill" data-percentage="98"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects" class="projects-section section-padding">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Projects</h2>
+        <div class="title-underline"></div>
+      </div>
+      <div class="projects-grid" id="projects-container">
+        <!-- 6 Projects - Loaded Dynamically -->
+        <!-- Fallbacks are embedded on load by JS or HTML template -->
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="services" class="services-section section-padding">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Services</h2>
+        <div class="title-underline"></div>
+      </div>
+      <div class="services-grid" id="services-container">
+        <!-- Loaded Dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING SECTION -->
+  <section id="pricing" class="pricing-section section-padding">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Pricing</h2>
+        <div class="title-underline"></div>
+      </div>
+      <div class="pricing-grid" id="pricing-container">
+        <!-- Loaded Dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="contact-section section-padding">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title" id="contact-title">Ready to Grow Your Digital Presence?</h2>
+        <div class="title-underline"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info-panel">
+          <p class="contact-intro-text" id="contact-text">
+            Have a project you would like to discuss? Fill out the contact form or send a message directly via email or WhatsApp, and let's build something outstanding.
+          </p>
+          <div class="contact-methods">
+            <div class="contact-method-card">
+              <i class="bi bi-envelope"></i>
+              <div>
+                <h4>Email Address</h4>
+                <a href="mailto:admin@syntaxmz.com" id="contact-email-link">admin@syntaxmz.com</a>
+              </div>
+            </div>
+            <div class="contact-method-card">
+              <i class="bi bi-whatsapp"></i>
+              <div>
+                <h4>WhatsApp Direct</h4>
+                <a href="https://wa.me/923000000000" id="contact-whatsapp-link" target="_blank">Message Mudasar</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-panel">
+          <form id="contact-form" class="premium-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="form-name">Name</label>
+                <input type="text" id="form-name" placeholder="John Doe" required>
+              </div>
+              <div class="form-group">
+                <label for="form-email">Email</label>
+                <input type="email" id="form-email" placeholder="john@example.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="form-message">Message</label>
+              <textarea id="form-message" rows="5" placeholder="Tell me about your project details..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+              <span>Send Message</span>
+              <i class="bi bi-send-fill"></i>
+            </button>
+            <div class="form-status" id="form-status"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS SECTION -->
+  <section class="testimonials-section section-padding">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">What My Clients Say</h2>
+        <div class="title-underline"></div>
+      </div>
+      <div class="testimonials-grid" id="testimonials-container">
+        <!-- Loaded Dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- FOLLOW ME SECTION -->
+  <section class="follow-section section-padding">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Follow Me</h2>
+        <div class="title-underline"></div>
+      </div>
+      <div class="social-links-grid">
+        <a href="https://linkedin.com/" class="social-card" id="social-linkedin" target="_blank">
+          <i class="bi bi-linkedin"></i>
+          <span>LinkedIn</span>
+        </a>
+        <a href="https://github.com/" class="social-card" id="social-github" target="_blank">
+          <i class="bi bi-github"></i>
+          <span>GitHub</span>
+        </a>
+        <a href="https://instagram.com/" class="social-card" id="social-instagram" target="_blank">
+          <i class="bi bi-instagram"></i>
+          <span>Instagram</span>
+        </a>
+        <a href="https://facebook.com/" class="social-card" id="social-facebook" target="_blank">
+          <i class="bi bi-facebook"></i>
+          <span>Facebook</span>
+        </a>
+        <a href="https://snapchat.com/" class="social-card" id="social-snapchat" target="_blank">
+          <i class="bi bi-snapchat"></i>
+          <span>Snapchat</span>
+        </a>
+        <a href="https://tiktok.com/" class="social-card" id="social-tiktok" target="_blank">
+          <i class="bi bi-tiktok"></i>
+          <span>TikTok</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col brand-col">
+        <h3 class="footer-logo" id="footer-logo">SyntaxMZ</h3>
+        <p class="footer-about" id="footer-about-text">
+          SyntaxMZ delivers high-end custom web design, portfolio creation, and custom CMS dashboard solutions designed to elevate brands and drive digital success.
+        </p>
+      </div>
+      <div class="footer-col links-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="/admin/login.html" class="admin-link-highlight"><i class="bi bi-shield-lock-fill"></i> Admin Panel</a></li>
+        </ul>
+      </div>
+      <div class="footer-col services-col">
+        <h4>Services</h4>
+        <ul>
+          <li>Portfolio Development</li>
+          <li>Business Websites</li>
+          <li>Landing Pages</li>
+          <li>Dashboard Development</li>
+          <li>UI/UX Design</li>
+        </ul>
+        <div class="footer-socials">
+          <a href="https://linkedin.com/" id="footer-social-linkedin" target="_blank"><i class="bi bi-linkedin"></i></a>
+          <a href="https://github.com/" id="footer-social-github" target="_blank"><i class="bi bi-github"></i></a>
+          <a href="https://instagram.com/" id="footer-social-instagram" target="_blank"><i class="bi bi-instagram"></i></a>
+          <a href="https://facebook.com/" id="footer-social-facebook" target="_blank"><i class="bi bi-facebook"></i></a>
+          <a href="https://snapchat.com/" id="footer-social-snapchat" target="_blank"><i class="bi bi-snapchat"></i></a>
+          <a href="https://tiktok.com/" id="footer-social-tiktok" target="_blank"><i class="bi bi-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-content">
+        <p id="footer-copyright">© 2026 SyntaxMZ. All Rights Reserved.</p>
+        <p class="credits-text">
+          Developed by <strong>Mudasar Zahoor</strong> | Made in Pakistan 🇵🇰
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script File -->
+  <script src="/js/main.js"></script>
+</body>
+</html>

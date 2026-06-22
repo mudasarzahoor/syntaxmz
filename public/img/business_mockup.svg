@@ -1,0 +1,23 @@
+<svg width="600" height="400" viewBox="0 0 600 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#1E3A8A" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" rx="16" fill="url(#grad6)" />
+  <rect x="30" y="30" width="540" height="340" rx="8" fill="#F8FAFC" />
+  <!-- Browser Header -->
+  <circle cx="50" cy="50" r="6" fill="#EF4444" />
+  <circle cx="70" cy="50" r="6" fill="#F59E0B" />
+  <circle cx="90" cy="50" r="6" fill="#10B981" />
+  <rect x="120" y="42" width="360" height="16" rx="4" fill="#E2E8F0" />
+  <!-- Layout -->
+  <rect x="60" y="90" width="220" height="140" rx="6" fill="#E2E8F0" />
+  <rect x="300" y="90" width="240" height="140" rx="6" fill="#E2E8F0" />
+  <rect x="60" y="250" width="480" height="90" rx="6" fill="#3B82F6" fill-opacity="0.1" />
+  <!-- Overlay -->
+  <rect x="30" y="60" width="540" height="310" fill="#111827" fill-opacity="0.6" rx="0" />
+  <rect x="200" y="180" width="200" height="45" rx="22" fill="#3B82F6" />
+  <text x="300" y="208" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" letter-spacing="1">COMING SOON</text>
+</svg>
